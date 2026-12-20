@@ -1,0 +1,26 @@
+# Environnement & secrets
+.env
+.env.*
+!.env.example
+
+# Exports locaux de migration (base SQL, archives)
+deploy-exports/
+
+# Next.js / Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.vercel/
+*.tsbuildinfo
+
+# WordPress : ne versionner que le thème personnalisé paroisse-headless
+cms/*
+!cms/wp-content/
+cms/wp-content/*
+!cms/wp-content/themes/
+cms/wp-content/themes/*
+!cms/wp-content/themes/paroisse-headless/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
