@@ -37,12 +37,15 @@ export default async function FinancialReportsPage() {
         <main className="min-h-screen bg-white text-slate-900">
             <Header />
 
-            <section className="py-16 sm:py-20 md:py-24 bg-slate-900 text-white">
+            <section className="py-16 sm:py-20 md:py-24 bg-gradient-to-br from-slate-950 via-mercy-blue to-deep-red/90 text-white">
                 <div className="container mx-auto px-4 text-center">
-                    <h1 className="text-3xl sm:text-4xl md:text-6xl font-black mb-4 sm:mb-6 uppercase tracking-tight">
-                        Transparence <span className="text-gold">Financière</span>
+                    <span className="inline-block text-xs font-bold uppercase tracking-[0.22em] text-gold-light mb-3">
+                        Gestion &amp; Confiance · PJMA
+                    </span>
+                    <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-bold mb-4 tracking-tight">
+                        Transparence <span className="text-gold-light italic">Financière</span>
                     </h1>
-                    <p className="text-base sm:text-xl max-w-2xl mx-auto text-gray-300">
+                    <p className="text-base sm:text-xl max-w-2xl mx-auto text-slate-200">
                         Retrouvez les bilans réguliers des dons reçus et des investissements engagés pour la construction de notre église.
                     </p>
                 </div>

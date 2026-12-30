@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Cormorant_Garamond, Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { PARISH_INFO } from "@/lib/parish-config";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -12,17 +13,23 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const cormorantSerif = Cormorant_Garamond({
+  variable: "--font-cormorant",
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  style: ["normal", "italic"],
+});
+
 export const metadata: Metadata = {
   title: {
-    default: "Paroisse Jésus Miséricordieux d’Amadahomé",
-    template: "%s | Paroisse Jésus Miséricordieux d’Amadahomé",
+    default: `${PARISH_INFO.name} (${PARISH_INFO.acronym})`,
+    template: `%s | ${PARISH_INFO.name}`,
   },
   description:
-    "Site officiel de la Paroisse Jésus Miséricordieux d’Amadahomé (Lomé, Togo) : horaires des messes, projet de construction de la nouvelle église, actualités, galerie et dons.",
+    "Site officiel de la Paroisse Jésus Miséricordieux d’Amadahomé (Archidiocèse de Lomé, Togo) : horaires des messes sur nos 3 lieux de culte, vie spirituelle, projet de construction de la nouvelle église, actualités et dons.",
   openGraph: {
-    title: "Paroisse Jésus Miséricordieux d’Amadahomé",
-    description:
-      "Bâtissons ensemble la Maison de Dieu à Amadahomé. Horaires des messes, suivi du chantier, actualités et dons.",
+    title: `${PARISH_INFO.name} — ${PARISH_INFO.mottos.trilogy}`,
+    description: PARISH_INFO.bio,
     locale: "fr_FR",
     type: "website",
   },
@@ -36,7 +43,7 @@ export default function RootLayout({
   return (
     <html lang="fr">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased bg-white text-slate-900`}
+        className={`${geistSans.variable} ${geistMono.variable} ${cormorantSerif.variable} antialiased bg-ivory text-slate-900`}
       >
         {children}
       </body>
