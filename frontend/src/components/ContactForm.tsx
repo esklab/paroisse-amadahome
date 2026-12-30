@@ -104,7 +104,7 @@ export default function ContactForm() {
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
                         className="w-full bg-white text-slate-900 border border-gray-200 p-4 rounded-xl focus:ring-2 focus:ring-gold outline-none"
-                        placeholder="+228 90 00 00 00"
+                        placeholder="+228 97 61 23 13"
                     />
                 </div>
             </div>
